@@ -84,7 +84,7 @@ pre{font-family:ui-monospace,Menlo,Consolas,monospace}
 <h2>Welcome to</h2>
 <h1>AI-TECHNOCRATS</h1>
 <div class="tag">✦ Where Code Meets Cognition ✦</div><p>A team of builders, coders and dreamers exploring Python, machine learning and the future of intelligence.</p>
-<div style="margin-top:20px;position:relative" class="row" ><a class="btn" href="#team">Meet the team</a><a class="btn" href="#collab" style="background:var(--card);border:1px solid var(--bd);color:var(--tx)">Collaborate</a></div>
+<div style="margin-top:20px;position:relative" class="row"><a class="btn" href="#team">Meet the team</a><a class="btn" href="#collab" style="background:var(--card);border:1px solid var(--bd);color:var(--tx)">Collaborate</a></div>
 </div>
 
 <section id="about">
@@ -192,8 +192,4 @@ try{const s=localStorage.getItem("aitm2");if(s)M=JSON.parse(s)}catch(e){}
 M=M.filter(m=>m[0]!=="Claude").map(m=>m[0]==="Hashim"?[DEF[2][0],m[1],m[2],m[3],"💎"]:m);
 function save(){try{localStorage.setItem("aitm2",JSON.stringify(M))}catch(e){}}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const TH=[["#7c5cff","#22d3ee","Cinzel Decorative"],["#22c55e","#a3e635","Audiowide"],["#f472b6","#fb923c","Pacifico"],["#f59e0b","#ef4444","Righteous"],["#06b6d4","#3b82f6","Lobster"],["#a855f7","#ec4899","Orbitron"]];
-function th(i){const t=TH[i%TH.length];return `--m1:${t[0]};--m2:${t[1]};--mf:'${t[2]}'`}
-function contacts(m){const ph=(m[2]||"").replace(/[^0-9+]/g,""),wa=ph.replace(/\D/g,""),off=`class="off" href="#team" onclick="alert('Phone number not added yet. Admin can add it.');return false"`;
-return `<div class="ct">${ph?`<a href="tel:${ph}">📞 Call</a>`:`<a ${off}>📞 Call</a>`}<a href="mailto:${esc(m[3]||EMAIL)}">✉️ Email</a>${wa?`<a href="https://wa.me/${wa}" target="_blank" rel="noopener">💬 WhatsApp</a>`:`<a ${off}>💬 WhatsApp</a>`}</div>`}
-function render(){document.getElementById("members").innerHTML=M.map((m,i)=>`<div class="card mc" style="${th(i)}"><div class="av">${es
+const TH=[["#7c5cff","#22d3ee","Cinzel Decorative"],["#22c55e","#a3e635","Audiowide"],["#f472b6","#fb923c","Pacifico"],["#f59e0b","#ef4444","Righteous"],["#06b6d4","#3b82f6","Lobster"],["#a855f7","#ec48
